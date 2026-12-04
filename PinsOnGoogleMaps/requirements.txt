@@ -1,0 +1,8 @@
+osmium
+playwright
+numpy
+scipy
+pillow
+torch
+requests
+tqdm

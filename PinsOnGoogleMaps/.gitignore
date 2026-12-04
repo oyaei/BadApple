@@ -1,0 +1,9 @@
+data/
+work/
+work_test/
+*.osm.pbf
+*.npz
+*.mp4
+*.sqlite*
+__pycache__/
+.pytest_cache/
